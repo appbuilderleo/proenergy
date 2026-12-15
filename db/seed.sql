@@ -81,8 +81,9 @@ FROM (VALUES
   ('Dra. Iva SITOE, MBA', 'CFO | Finance & Compliance | CSK Lead Project Finance', '/assets/team-iva.webp', 2),
   ('Dra. Neusa MACUACUA', 'CSO | Legal and Sales Manager | CSK Project Legal and Logistics', '/assets/team-neusa.webp', 3),
   ('Engrº. Melchior NHATHAVE', 'Engineering Manager | CSK Lead Project Engineer', '/assets/team-melchior.webp', 4),
-  ('Engrº. Marco Coscione', 'CSK Business Developer Associate', '/assets/team-marco.webp', 5),
-  ('Engrº. Luis MASSANGO', 'Head of IT Directorate | CSK Lead IT Partners', '/assets/team-luis.webp', 6),
-  ('Engrº. Leo MUALULE', 'IT Advisor | CSK IT Partner', '/assets/team-leo.webp', 7)
+  ('Cristina MULIMA, Lic., OCAM', 'Financial, Payroll & HR Manager | CSK Project Financial, Payroll & HR', '/assets/team-cristina.webp', 5),
+  ('Engrº. Marco Coscione', 'CSK Business Developer Associate', '/assets/team-marco.webp', 6),
+  ('Engrº. Luis MASSANGO', 'Head of IT Directorate | CSK Lead IT Partners', '/assets/team-luis.webp', 7),
+  ('Engrº. Leo MUALULE', 'IT Advisor | CSK IT Partner', '/assets/team-leo.webp', 8)
 ) AS v(name, role, image_path, sort_order)
 WHERE NOT EXISTS (SELECT 1 FROM team_members WHERE team_members.name = v.name);

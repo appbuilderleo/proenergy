@@ -80,6 +80,17 @@
     }
   }
 
+  const SHORT_CODE = { en: 'EN', pt: 'PT', fr: 'FR', es: 'ES', de: 'DE', nl: 'NL', 'zh-CN': 'ZH' };
+
+  function syncLangControls(lang) {
+    document.querySelectorAll('[data-lang-select]').forEach((sel) => {
+      if (sel.value !== lang) sel.value = lang;
+    });
+    document.querySelectorAll('[data-lang-code]').forEach((badge) => {
+      badge.textContent = SHORT_CODE[lang] || 'EN';
+    });
+  }
+
   function applyDict(lang, dict) {
     snapshotOriginals();
     document.documentElement.lang = lang;
@@ -113,9 +124,7 @@
       document.title = dict && dict[titleKey] ? dict[titleKey] : document.documentElement.dataset.origTitle;
     }
 
-    document.querySelectorAll('[data-lang-select]').forEach((sel) => {
-      if (sel.value !== lang) sel.value = lang;
-    });
+    syncLangControls(lang);
   }
 
   async function setLanguage(lang, persist = true) {
@@ -142,9 +151,7 @@
     if (initial !== 'en' && document.documentElement.getAttribute('lang') !== initial) {
       setLanguage(initial, false);
     } else {
-      document.querySelectorAll('[data-lang-select]').forEach((sel) => {
-        sel.value = initial;
-      });
+      syncLangControls(initial);
     }
   }
 

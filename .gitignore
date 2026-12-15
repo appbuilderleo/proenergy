@@ -4,6 +4,7 @@ node_modules/
 .10k/tools/.models/
 photos/
 review/
+WhatsApp*
 *.log
 Thumbs.db
 .DS_Store
