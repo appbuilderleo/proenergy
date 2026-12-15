@@ -78,8 +78,8 @@ INSERT INTO team_members (name, role, image_path, sort_order)
 SELECT v.name, v.role, v.image_path, v.sort_order
 FROM (VALUES
   ('Dr. Engrº. Dinis VILANCULOS, Ph.D', 'CEO | Managing Director | CSK Lead Project Developer', '/assets/team-dinis.webp', 1),
-  ('Dra. Iva SITOE, MBA', 'CFO | Finance & Compliance | CSK Lead Project Finance', '/assets/team-iva.webp', 2),
-  ('Dra. Neusa MACUACUA', 'CSO | Legal and Sales Manager | CSK Project Legal and Logistics', '/assets/team-neusa.webp', 3),
+  ('Iva SITOE, MBA Fractional', 'CFO | Finance & Compliance | CSK Lead Project Finance', '/assets/team-iva.webp', 2),
+  ('Dr. Neusa MACUACUA, LL.B', 'CSO | Legal and Sales Manager | CSK Project Legal and Logistics', '/assets/team-neusa.webp', 3),
   ('Engrº. Melchior NHATHAVE', 'Engineering Manager | CSK Lead Project Engineer', '/assets/team-melchior.webp', 4),
   ('Cristina MULIMA, Lic., OCAM', 'Financial, Payroll & HR Manager | CSK Project Financial, Payroll & HR', '/assets/team-cristina.webp', 5),
   ('Engrº. Marco Coscione', 'CSK Business Developer Associate', '/assets/team-marco.webp', 6),
