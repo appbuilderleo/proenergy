@@ -1,0 +1,22 @@
+{
+  "name": "proenergy-africa",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Proenergy Africa — Institutional web platform with 10K Websites scroll/depth/fx engine, 7-language i18n, and Node.js + PostgreSQL backend.",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "migrate": "node server/migrate.js",
+    "check": "node .10k/tools/check.mjs site review",
+    "preview": "node .10k/tools/preview.mjs site --port 8080"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "nodemailer": "^6.10.0",
+    "pg": "^8.14.1"
+  }
+}
